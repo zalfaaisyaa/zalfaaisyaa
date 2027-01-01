@@ -1,5 +1,5 @@
 Hi! 👋🏻
-you can call me **Zalfa** or just **"Fa"**
+you can call me **Zalfa** or just **"Fa"**.
 this is my space to share scripts, workflows, and progress in bioinformatics & genomics.
 
 ### Academic Background
